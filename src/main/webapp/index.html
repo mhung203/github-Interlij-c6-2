@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Survey Form</title>
+    <link rel="stylesheet" href="main.css">
+</head>
+<body>
+<div class="container">
+    <h1>Join our survey</h1>
+    <p>Please enter your information below:</p>
+
+    <form action="survey" method="post">
+        <label for="email">Email:</label>
+        <input type="email" id="email" name="email" required>
+
+        <label for="firstName">First Name:</label>
+        <input type="text" id="firstName" name="firstName" required>
+
+        <label for="lastName">Last Name:</label>
+        <input type="text" id="lastName" name="lastName" required>
+
+        <label for="heardFrom">Heard From:</label>
+        <select id="heardFrom" name="heardFrom">
+            <option>Search Engine</option>
+            <option>Friend</option>
+            <option>Advertisement</option>
+            <option>Other</option>
+        </select>
+        <label>Updates:</label>
+        <div class="checkbox">
+            <input type="checkbox" id="updates" name="updates">
+            <label for="updates">Yes, send me updates</label>
+        </div>
+
+        <label>Contact Via:</label>
+        <div class="radio">
+            <input type="radio" id="emailContact" name="contact" value="Email" checked>
+            <label for="emailContact">Email</label>
+
+            <input type="radio" id="phoneContact" name="contact" value="Phone">
+            <label for="phoneContact">Phone</label>
+        </div>
+
+        <input type="submit" value="Submit">
+    </form>
+</div>
+</body>
+</html>
